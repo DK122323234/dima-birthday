@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="686.0" prefWidth="987.0" style="-fx-background-color: #FFB6C1;" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.dimabirthday.HelloController">
+  <children>
+    <GridPane layoutX="96.0" layoutY="199.0" prefHeight="420.0" prefWidth="761.0">
+      <columnConstraints>
+        <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+        <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+        <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+        <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+        <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+      </columnConstraints>
+      <rowConstraints>
+        <RowConstraints />
+        <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+        <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+        <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+        <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+      </rowConstraints>
+      <children>
+        <ImageView fx:id="heart0" fitHeight="197.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true" GridPane.rowIndex="1">
+          <image>
+            <Image url="@file:///C:/Users/1/IdeaProjects/dima-diary/dataPhoto/2025-10-02_1" />
+          </image>
+        </ImageView>
+        <ImageView fx:id="heart1" fitHeight="197.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true" GridPane.columnIndex="1" GridPane.rowIndex="1">
+          <image>
+            <Image url="file:///C:/Users/1/IdeaProjects/dima-diary/dataPhoto/2025-10-02_1" />
+          </image>
+        </ImageView>
+        <ImageView fx:id="heart3" fitHeight="197.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true" GridPane.columnIndex="3" GridPane.rowIndex="1">
+          <image>
+            <Image url="file:///C:/Users/1/IdeaProjects/redHeart.png" />
+          </image>
+        </ImageView>
+        <ImageView fx:id="heart2" fitHeight="197.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true" GridPane.columnIndex="2" GridPane.rowIndex="1">
+          <image>
+            <Image url="@../../../../../../../../pixil-frame-0%20(1).png" />
+          </image>
+        </ImageView>
+        <ImageView fx:id="heart4" fitHeight="197.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true" GridPane.columnIndex="4" GridPane.rowIndex="1">
+          <image>
+            <Image url="@../../../../../../../../pixil-frame-0%20(1).png" />
+          </image>
+        </ImageView>
+        <ImageView fx:id="heart5" fitHeight="197.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true" GridPane.rowIndex="2">
+          <image>
+            <Image url="@../../../../../../../../pixil-frame-0%20(1).png" />
+          </image>
+        </ImageView>
+        <ImageView fx:id="heart6" fitHeight="197.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true" GridPane.columnIndex="1" GridPane.rowIndex="2">
+          <image>
+            <Image url="@../../../../../../../../pixil-frame-0%20(1).png" />
+          </image>
+        </ImageView>
+        <ImageView fx:id="heart7" fitHeight="197.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true" GridPane.columnIndex="2" GridPane.rowIndex="2">
+          <image>
+            <Image url="@../../../../../../../../pixil-frame-0%20(1).png" />
+          </image>
+        </ImageView>
+        <ImageView fx:id="heart8" fitHeight="197.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true" GridPane.columnIndex="3" GridPane.rowIndex="2">
+          <image>
+            <Image url="@../../../../../../../../pixil-frame-0%20(1).png" />
+          </image>
+        </ImageView>
+        <ImageView fx:id="heart9" fitHeight="197.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true" GridPane.columnIndex="4" GridPane.rowIndex="2">
+          <image>
+            <Image url="@../../../../../../../../pixil-frame-0%20(1).png" />
+          </image>
+        </ImageView>
+        <ImageView fx:id="heart10" fitHeight="197.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true" GridPane.rowIndex="3">
+          <image>
+            <Image url="@../../../../../../../../pixil-frame-0%20(1).png" />
+          </image>
+        </ImageView>
+        <ImageView fx:id="heart11" fitHeight="197.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true" GridPane.columnIndex="1" GridPane.rowIndex="3">
+          <image>
+            <Image url="@../../../../../../../../pixil-frame-0%20(1).png" />
+          </image>
+        </ImageView>
+        <ImageView fx:id="heart12" fitHeight="197.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true" GridPane.columnIndex="3" GridPane.rowIndex="3">
+          <image>
+            <Image url="@../../../../../../../../pixil-frame-0%20(1).png" />
+          </image>
+        </ImageView>
+        <ImageView fx:id="heart13" fitHeight="197.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true" GridPane.columnIndex="4" GridPane.rowIndex="3">
+          <image>
+            <Image url="@../../../../../../../../pixil-frame-0%20(1).png" />
+          </image>
+        </ImageView>
+        <ImageView fx:id="heart14" fitHeight="197.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true" GridPane.columnIndex="2" GridPane.rowIndex="3">
+          <image>
+            <Image url="@../../../../../../../../pixil-frame-0%20(1).png" />
+          </image>
+        </ImageView>
+        <ImageView fx:id="heart15" fitHeight="197.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true" GridPane.rowIndex="4">
+          <image>
+            <Image url="@../../../../../../../../pixil-frame-0%20(1).png" />
+          </image>
+        </ImageView>
+        <ImageView fx:id="heart16" fitHeight="197.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true" GridPane.columnIndex="1" GridPane.rowIndex="4">
+          <image>
+            <Image url="@../../../../../../../../pixil-frame-0%20(1).png" />
+          </image>
+        </ImageView>
+        <ImageView fx:id="heart17" fitHeight="197.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true" GridPane.columnIndex="2" GridPane.rowIndex="4">
+          <image>
+            <Image url="@../../../../../../../../pixil-frame-0%20(1).png" />
+          </image>
+        </ImageView>
+        <ImageView fx:id="heart18" fitHeight="197.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true" GridPane.columnIndex="3" GridPane.rowIndex="4">
+          <image>
+            <Image url="@../../../../../../../../pixil-frame-0%20(1).png" />
+          </image>
+        </ImageView>
+        <ImageView fx:id="heart19" fitHeight="197.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true" GridPane.columnIndex="4" GridPane.rowIndex="4">
+          <image>
+            <Image url="@../../../../../../../../pixil-frame-0%20(1).png" />
+          </image>
+        </ImageView>
+        <Button fx:id="heartClick0" mnemonicParsing="false" onAction="#click" opacity="0.0" prefHeight="116.0" prefWidth="203.0" GridPane.rowIndex="1" />
+        <Button fx:id="heartClick1" mnemonicParsing="false" onAction="#click" opacity="0.0" prefHeight="116.0" prefWidth="203.0" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+        <Button fx:id="heartClick2" mnemonicParsing="false" onAction="#click" opacity="0.0" prefHeight="116.0" prefWidth="203.0" GridPane.columnIndex="2" GridPane.rowIndex="1" />
+        <Button fx:id="heartClick3" mnemonicParsing="false" onAction="#click" opacity="0.0" prefHeight="116.0" prefWidth="203.0" GridPane.columnIndex="3" GridPane.rowIndex="1" />
+        <Button fx:id="heartClick4" mnemonicParsing="false" onAction="#click" opacity="0.0" prefHeight="116.0" prefWidth="203.0" GridPane.columnIndex="4" GridPane.rowIndex="1" />
+        <Button fx:id="heartClick5" mnemonicParsing="false" onAction="#click" opacity="0.0" prefHeight="116.0" prefWidth="203.0" GridPane.rowIndex="2" />
+        <Button fx:id="heartClick6" mnemonicParsing="false" onAction="#click" opacity="0.0" prefHeight="116.0" prefWidth="203.0" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+        <Button fx:id="heartClick7" mnemonicParsing="false" onAction="#click" opacity="0.0" prefHeight="116.0" prefWidth="203.0" GridPane.columnIndex="2" GridPane.rowIndex="2" />
+        <Button fx:id="heartClick8" mnemonicParsing="false" onAction="#click" opacity="0.0" prefHeight="116.0" prefWidth="203.0" GridPane.columnIndex="3" GridPane.rowIndex="2" />
+        <Button fx:id="heartClick9" mnemonicParsing="false" onAction="#click" opacity="0.0" prefHeight="116.0" prefWidth="203.0" GridPane.columnIndex="4" GridPane.rowIndex="2" />
+        <Button fx:id="heartClick10" mnemonicParsing="false" onAction="#click" opacity="0.0" prefHeight="116.0" prefWidth="203.0" GridPane.rowIndex="3" />
+        <Button fx:id="heartClick11" mnemonicParsing="false" onAction="#click" opacity="0.0" prefHeight="116.0" prefWidth="203.0" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+        <Button fx:id="heartClick12" mnemonicParsing="false" onAction="#click" opacity="0.0" prefHeight="116.0" prefWidth="203.0" GridPane.columnIndex="2" GridPane.rowIndex="3" />
+        <Button fx:id="heartClick13" mnemonicParsing="false" onAction="#click" opacity="0.0" prefHeight="116.0" prefWidth="203.0" GridPane.columnIndex="3" GridPane.rowIndex="3" />
+        <Button fx:id="heartClick14" mnemonicParsing="false" onAction="#click" opacity="0.0" prefHeight="116.0" prefWidth="203.0" GridPane.columnIndex="3" GridPane.rowIndex="3" />
+        <Button fx:id="heartClick15" mnemonicParsing="false" onAction="#click" opacity="0.0" prefHeight="116.0" prefWidth="203.0" GridPane.columnIndex="4" GridPane.rowIndex="3" />
+        <Button fx:id="heartClick16" mnemonicParsing="false" onAction="#click" opacity="0.0" prefHeight="116.0" prefWidth="203.0" GridPane.rowIndex="4" />
+        <Button fx:id="heartClick17" mnemonicParsing="false" onAction="#click" opacity="0.0" prefHeight="116.0" prefWidth="203.0" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+        <Button fx:id="heartClick18" mnemonicParsing="false" onAction="#click" opacity="0.0" prefHeight="116.0" prefWidth="203.0" GridPane.columnIndex="3" GridPane.rowIndex="4" />
+        <Button fx:id="heartClick19" mnemonicParsing="false" onAction="#click" opacity="0.0" prefHeight="116.0" prefWidth="203.0" GridPane.columnIndex="4" GridPane.rowIndex="4" />
+        <Label fx:id="eg" text="Label" GridPane.rowIndex="1" />
+      </children>
+    </GridPane>
+    <Label layoutX="231.0" layoutY="35.0" prefHeight="93.0" prefWidth="503.0">
+      <font>
+        <Font size="35.0" />
+      </font>
+    </Label>
+  </children>
+</AnchorPane>
